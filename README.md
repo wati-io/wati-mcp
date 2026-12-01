@@ -41,6 +41,12 @@ Try: *"Show the leads who haven't replied in 3 days"*, *"Which Instagram comment
 | Claude Code (plugin) | `/plugin marketplace add wati-io/wati-mcp`, then `/plugin install wati@wati` |
 | Muse Code, Cursor, VS Code, Codex, Gemini CLI, Windsurf, others | See [`AGENTS.md`](AGENTS.md#4-set-it-up-in-your-client) |
 
+## Set up Web Chat on your website
+
+In a workspace with Web Chat enabled, ask your assistant to “set up website chat to collect leads.” The assistant uses `wati_get_webchat_widget` to read the current workspace’s settings. Review the proposed welcome message and form fields together. After you approve, `wati_update_webchat_widget` saves them and returns the installation script for that workspace. Paste the script into your website. Wati attributes the installation to MCP when a visitor loads the widget.
+
+Workspace administrators can also change the offline message, display name, colour, conversation starters (up to five), and an HTTPS quick action button such as a booking link.
+
 ## Daily WhatsApp brief with Meta Muse
 
 Muse can check Wati for you every morning and nudge you during the day, so you don't have to dig through the inbox. Connect Wati to Muse first (see the table above), then copy this prompt into Muse. Edit the **My settings** block before you send it.
