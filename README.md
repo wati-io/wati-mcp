@@ -45,7 +45,7 @@ Try: *"Show the leads who haven't replied in 3 days"*, *"Which Instagram comment
 
 In a workspace with Web Chat enabled, ask your assistant to “set up website chat to collect leads.” The assistant uses `wati_get_webchat_widget` to read the current workspace’s settings. Review the proposed welcome message and form fields together. After you approve, `wati_update_webchat_widget` saves them and returns the installation script for that workspace. Paste the script into your website. Wati attributes the installation to MCP when a visitor loads the widget. If your Dashboard has no installation address configured, the assistant can still save your settings and will explain why the script is unavailable.
 
-Workspace administrators can also change the offline message, display name, colour, conversation starters (up to five), and an HTTPS quick action button such as a booking link.
+Workspace administrators can also change the offline message, display name, colour, and an HTTPS quick action button such as a booking link.
 
 ## Daily WhatsApp brief with Meta Muse
 
