@@ -36,7 +36,7 @@ With a Shopify store already connected to Wati, ask “Which checkouts were aban
 
 | Tool | What you can read |
 | --- | --- |
-| `wati_list_shopify_abandoned_checkouts` | Unrecovered checkouts, cart items, total, and recovery link when Shopify permits it. |
+| `wati_list_shopify_abandoned_checkouts` | Unrecovered checkouts synced to Wati, including cart items, total, and the saved recovery link when available. |
 | `wati_list_shopify_orders` | Orders by creation time, status, and fulfillment, including first-time buyer and delivery date when available. |
 | `wati_list_shopify_customers` | Customers in a Shopify segment or matching minimum spend and last-order date filters. |
 | `wati_get_shopify_product_stock` | Stock for up to 25 Shopify Product or ProductVariant global IDs. |
