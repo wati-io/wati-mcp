@@ -30,6 +30,19 @@ Read https://raw.githubusercontent.com/wati-io/wati-mcp/main/AGENTS.md and conne
 
 Try: *"Show the leads who haven't replied in 3 days"*, *"Which Instagram comments haven't I answered?"* or *"List my Astra agents and summarize their escalation rules."*
 
+## Shopify reads
+
+With a Shopify store already connected to Wati, ask “Which checkouts were abandoned in the last 24 hours?” Use your existing Wati login in ChatGPT, Claude, Cursor, or another MCP client. Tool availability appears in `tools/list`.
+
+| Tool | What you can read |
+| --- | --- |
+| `wati_list_shopify_abandoned_checkouts` | Unrecovered checkouts synced to Wati, including cart items and the total in the customer's checkout currency. `createdAt` is when Wati first saved the checkout. |
+| `wati_list_shopify_orders` | Orders by creation time, status, and fulfillment, including first-time buyer and delivery date when available. Orders older than 60 days require the store's `read_all_orders` grant. |
+| `wati_list_shopify_customers` | Customers in a Shopify segment or matching minimum spend or last-order date. Supply at least one criterion. |
+| `wati_get_shopify_product_stock` | Stock for up to 25 Shopify Product or ProductVariant global IDs. |
+
+Workspace administrators can read all four. Dashboard Viewers can read stock. Pass `shopify_domain` when you have several stores. Lists return up to 25 records per page. To continue, pass `next_cursor` as `after` with the same filters and returned time window. Checkout and order windows default to the past 24 hours. Phone numbers and checkout recovery links require confirmed WhatsApp opt-in. If Shopify asks for additional permissions, a store admin can reauthorize the existing Wati connection. On a rate-limit response, wait before retrying.
+
 ## Quick setup
 
 | Client | How |
